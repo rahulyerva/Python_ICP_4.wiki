@@ -15,8 +15,10 @@
 **Workflow:-**
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/1.JPG)
 
+![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/1-o.JPG)
 
 **Conclusion:-**
+
 
 **2.) Implement linear SVM method using scikit libraryUse the same dataset above Which algorithm you got better accuracy? Can you justify why?**
 
@@ -29,6 +31,8 @@ Here we are using the SVM method on given iris dataset .i.e we are drawing an li
 
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/2.JPG)
 
+![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/2-o.JPG)
+
 **Conclusion:-**
 
 **3.) use the SVM with RBF kernel on the same dataset. How the result changed?**
@@ -40,6 +44,8 @@ Here we are using the SVM method on given iris dataset .i.e we are drawing an li
 **Workflow:-**
 
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/3.JPG)
+
+![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/3-o.JPG)
 
 **Conclusion:-**
 
