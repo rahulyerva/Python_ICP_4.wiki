@@ -25,6 +25,7 @@
 **Approach:-**
 
 **Workflow:-**
+
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/2.JPG)
 
 **Conclusion:-**
@@ -36,6 +37,8 @@
 **Approach:-**
 
 **Workflow:-**
+
+![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/3.JPG)
 
 **Conclusion:-**
 
