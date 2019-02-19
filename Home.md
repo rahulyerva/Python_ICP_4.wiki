@@ -52,7 +52,7 @@ Hence using SVM the train accuracy is 0.59 and test accuracy is 0.9
 **Conclusion:-**
 Here using the SVM using RBF method we are getting train accuracy as 0.903 approximately and test accuracy as 0.96 approx.
 
-**In comparision with both rbf kernel svm is always MORE ACCURATE than linear svm. **
+**In comparision with both rbf kernel svm is always MORE ACCURATE than linear svm.**
 
 
 
