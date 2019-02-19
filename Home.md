@@ -13,7 +13,7 @@
 **Approach:-**
 
 **Workflow:-**
-**![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/1.JPG)
+![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/1.JPG)
 
 
 **Conclusion:-**
