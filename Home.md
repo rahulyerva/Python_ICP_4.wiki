@@ -2,6 +2,7 @@
 ## Python Deep Learning
 
 **Name**: Rahul Reddy Yerva
+
 **Student ID**: 16231559
 
 
@@ -17,7 +18,7 @@
 
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/1-o.JPG)
 
-**Conclusion:-**
+**Conclusion:-** Hence the train accuracy is approximately 0.5 and test accuracy is approximately 0.93.
 
 
 **2.) Implement linear SVM method using scikit libraryUse the same dataset above Which algorithm you got better accuracy? Can you justify why?**
@@ -34,6 +35,7 @@ Here we are using the SVM method on given iris dataset .i.e we are drawing an li
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/2-o.JPG)
 
 **Conclusion:-**
+Hence using SVM the train accuracy is 0.59 and test accuracy is 0.9
 
 **3.) use the SVM with RBF kernel on the same dataset. How the result changed?**
 
@@ -48,6 +50,7 @@ Here we are using the SVM method on given iris dataset .i.e we are drawing an li
 ![](https://github.com/rahulyerva/Python_ICP_4/blob/master/Screenshots/3-o.JPG)
 
 **Conclusion:-**
+Here using the SVM using RBF method we are getting train accuracy as 0.903 approximately and test accuracy as 0.96 approx.
 
 
 
